@@ -1,0 +1,125 @@
+  color: var(--stone-text);
+  margin-top: 0.6rem;
+}
+aside p { font-size: 0.93rem; }
+aside h3 { font-size: 1.15rem; margin-top: 1.6rem; }
+
+.meta-list { margin: 0; font-size: 0.88rem; }
+.meta-list dt {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--stone-text);
+  margin-top: 0.9rem;
+}
+.meta-list dd { margin: 0.1rem 0 0; }
+
+footer {
+  border-top: 2px solid var(--ink);
+  margin: 4rem 2rem 0;
+  padding: 1.8rem 0 3rem;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+footer p { margin: 0 0 0.35rem; }
+.footer-mail a { color: var(--stone-text); }
+footer small {
+  display: block;
+  margin-top: 1.4rem;
+  text-transform: none;
+  letter-spacing: 0;
+  font-family: var(--sans);
+  color: var(--stone-text);
+}
+
+
+/* SECTION B: YOUR WORK */
+
+/* EXERCISE 1 */
+nav {
+  display: flex;
+  /* 1a */ justify-content: space-between;
+  /* 1b */ align-items: center;
+}
+
+/* EXERCISE 2 */
+.nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  /* 2a */ display: flex;
+  gap: 1.75rem;
+}
+
+/* EXERCISE 3 */
+.hero {
+  /* 3a */ display: flex;
+  /* 3b */ align-items: center;
+  /* 3c */ gap: 3rem;
+}
+
+/* EXERCISE 5 */
+.gallery {
+  display: grid;
+  /* 5a */ grid-template-columns: repeat(3, 1fr);
+  /* 5b */ gap: 1.5rem;
+}
+
+/* EXERCISE 7 */
+.feature {
+  /* 7a */ grid-column: span 2;
+}
+
+/* EXERCISE 8 */
+main {
+  display: grid;
+  /* 8a */ grid-template-columns: 2fr 1fr;
+  gap: 2.5rem;
+}
+
+
+/* SECTION C: RESPONSIVE */
+
+/* EXERCISE 11 */
+@media (max-width: 768px) {
+
+  main {
+    /* 11a */ grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    /* 11b */ grid-template-columns: repeat(2, 1fr);
+  }
+
+  .feature {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .gallery {
+    /* 11c */ grid-template-columns: 1fr;
+  }
+
+  .feature {
+    grid-column: span 1;
+  }
+
+  nav {
+    /* 11d */ flex-direction: column;
+    gap: 0.5rem;
+    padding-bottom: 0.75rem;
+  }
+
+  .hero {
+    /* 11e */ flex-direction: column;
+  }
+
+  h1 { font-size: 1.9rem; }
+  main { padding: 1.5rem 1rem; }
+  .site-header { padding: 0 1rem; }
+}
